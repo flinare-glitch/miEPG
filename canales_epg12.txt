@@ -6,6 +6,8 @@
 6aeb2361201a26e8b11dae9e,Universal Action,https://images.pluto.tv/channels/6aeb2361201a26e8b11dae9e/colorLogoPNG_1793903818129.png
 6aeb235c505ec141429edae4,Universal Crime,https://images.pluto.tv/channels/6aeb235c505ec141429edae4/colorLogoPNG_1793812828594.png
 6aeb236892aa8f3b1f1bfdd9,The Lone Ranger,https://images.pluto.tv/channels/6aeb236892aa8f3b1f1bfdd9/colorLogoPNG_1793814363960.png
+6ae3b4a8505ec1414275274b,The Bold and the Beautiful,https://images.pluto.tv/channels/6ae3b4a8505ec1414275274b/colorLogoPNG_1796821198521.png
+6ae3b529426c6f0841f7fd9a,Untold Stories of the E.R.,https://images.pluto.tv/channels/6ae3b529426c6f0841f7fd9a/colorLogoPNG_1796821564220.png
 6712256349c4060008e9e0f0,Pluto TV Advent Calendar,https://images.pluto.tv/channels/6712256349c4060008e9e0f0/colorLogoPNG.png
 62fb6d4308f5ec0007453c09,Christmas 365,https://images.pluto.tv/channels/62fb6d4308f5ec0007453c09/colorLogoPNG.png
 6729d651c7626f0008b5dacf,Hearties Christmas 2026,https://images.pluto.tv/channels/6729d651c7626f0008b5dacf/colorLogoPNG_1793357896689.png
@@ -119,8 +121,8 @@
 65cf8ace332fec00081e7ea2,Ghost Hunters,https://images.pluto.tv/channels/65cf8ace332fec00081e7ea2/colorLogoPNG.png
 63934c218ef524000757b122,HauntTV,https://images.pluto.tv/channels/63934c218ef524000757b122/colorLogoPNG.png
 6aa2c09cf5f14c2045c7c87a,Paranormal Chronicles,https://images.pluto.tv/channels/6aa2c09cf5f14c2045c7c87a/colorLogoPNG_1790356068202.png
-688a44cf5d73ec0a3f49718b,Weeds / Nurse Jackie,https://images.pluto.tv/channels/688a44cf5d73ec0a3f49718b/colorLogoPNG_1756145413989.png
 6ae9d256d2ae5a36b3d3103d,Nip/Tuck,https://images.pluto.tv/channels/6ae9d256d2ae5a36b3d3103d/colorLogoPNG_1793728817640.png
+688a44cf5d73ec0a3f49718b,Weeds / Nurse Jackie,https://images.pluto.tv/channels/688a44cf5d73ec0a3f49718b/colorLogoPNG_1756145413989.png
 6ae9d1faa0c7adad77acf7e4,Nikita,https://images.pluto.tv/channels/6ae9d1faa0c7adad77acf7e4/colorLogoPNG_1793728726459.png
 62bdae69a47b6c00076af298,Baywatch,https://images.pluto.tv/channels/62bdae69a47b6c00076af298/colorLogoPNG.png
 65cf8d7428730900087c5907,Nashville,https://images.pluto.tv/channels/65cf8d7428730900087c5907/colorLogoPNG.png
