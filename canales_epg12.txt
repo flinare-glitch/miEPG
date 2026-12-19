@@ -7,7 +7,7 @@
 6aeb235c505ec141429edae4,Universal Crime,https://images.pluto.tv/channels/6aeb235c505ec141429edae4/colorLogoPNG_1793812828594.png
 6aeb236892aa8f3b1f1bfdd9,The Lone Ranger,https://images.pluto.tv/channels/6aeb236892aa8f3b1f1bfdd9/colorLogoPNG_1793814363960.png
 6ae3b4a8505ec1414275274b,The Bold and the Beautiful,https://images.pluto.tv/channels/6ae3b4a8505ec1414275274b/colorLogoPNG_1797267696576.png
-6ae3b529426c6f0841f7fd9a,Untold Stories of the E.R.,https://images.pluto.tv/channels/6ae3b529426c6f0841f7fd9a/colorLogoPNG_1796821564220.png
+6ae3b529426c6f0841f7fd9a,Untold Stories of the E.R.,https://images.pluto.tv/channels/6ae3b529426c6f0841f7fd9a/colorLogoPNG_1797605348517.png
 6712256349c4060008e9e0f0,Pluto TV Advent Calendar,https://images.pluto.tv/channels/6712256349c4060008e9e0f0/colorLogoPNG.png
 62fb6d4308f5ec0007453c09,Christmas 365,https://images.pluto.tv/channels/62fb6d4308f5ec0007453c09/colorLogoPNG.png
 6729d651c7626f0008b5dacf,Hearties Christmas 2026,https://images.pluto.tv/channels/6729d651c7626f0008b5dacf/colorLogoPNG_1793357896689.png
@@ -172,8 +172,8 @@
 6310cbee5a8ad300070fdb7c,Best of The Drew Barrymore Show,https://images.pluto.tv/channels/6310cbee5a8ad300070fdb7c/colorLogoPNG.png
 666815f24b9fb400083f7e31,Best of Dr. Phil,https://images.pluto.tv/channels/666815f24b9fb400083f7e31/colorLogoPNG.png
 62e92e536f28870007fa9b3a,The Judge Judy Channel,https://images.pluto.tv/channels/62e92e536f28870007fa9b3a/colorLogoPNG.png
-62e93d0a80d8d10008a0181e,Nosey,https://images.pluto.tv/channels/62e93d0a80d8d10008a0181e/colorLogoPNG.png
-638e0f4832494900074481e7,Confess by Nosey,https://images.pluto.tv/channels/638e0f4832494900074481e7/colorLogoPNG.png
+62e93d0a80d8d10008a0181e,Nosey,https://images.pluto.tv/channels/62e93d0a80d8d10008a0181e/colorLogoPNG_1797624736653.png
+638e0f4832494900074481e7,Confess by Nosey,https://images.pluto.tv/channels/638e0f4832494900074481e7/colorLogoPNG_1797624709703.png
 6368e15a51e9560007c592ed,OUTflix Proud,https://images.pluto.tv/channels/6368e15a51e9560007c592ed/colorLogoPNG_1789142547640.png
 66166ce7aec96800080f6bd3,The Graham Norton Show,https://images.pluto.tv/channels/66166ce7aec96800080f6bd3/colorLogoPNG.png
 65a803b607e03a0008925118,Hot Ones,https://images.pluto.tv/channels/65a803b607e03a0008925118/colorLogoPNG.png
