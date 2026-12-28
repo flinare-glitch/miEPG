@@ -1,14 +1,8 @@
 # Fuente: https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/ca.xml.gz
 62ea41f42db3220007db97a6,Pluto TV Christmas,https://images.pluto.tv/channels/62ea41f42db3220007db97a6/colorLogoPNG_1796165267370.png
 66fe4f71b2ffb100080baae3,Pluto TV Hibernation Movies,https://images.pluto.tv/channels/66fe4f71b2ffb100080baae3/colorLogoPNG.png
-6aeb2344525f7ccedc0594c5,Murder, She Wrote,https://images.pluto.tv/channels/6aeb2344525f7ccedc0594c5/colorLogoPNG_1793812469082.png
-6aeb23543c78e938a844472a,Little House on the Prairie,https://images.pluto.tv/channels/6aeb23543c78e938a844472a/colorLogoPNG_1793812534142.png
-6aeb2361201a26e8b11dae9e,Universal Action,https://images.pluto.tv/channels/6aeb2361201a26e8b11dae9e/colorLogoPNG_1793903818129.png
-6aeb235c505ec141429edae4,Universal Crime,https://images.pluto.tv/channels/6aeb235c505ec141429edae4/colorLogoPNG_1793812828594.png
-6aeb236892aa8f3b1f1bfdd9,The Lone Ranger,https://images.pluto.tv/channels/6aeb236892aa8f3b1f1bfdd9/colorLogoPNG_1793814363960.png
 6ae3b4a8505ec1414275274b,The Bold and the Beautiful,https://images.pluto.tv/channels/6ae3b4a8505ec1414275274b/colorLogoPNG_1797267696576.png
 6ae3b529426c6f0841f7fd9a,Untold Stories of the E.R.,https://images.pluto.tv/channels/6ae3b529426c6f0841f7fd9a/colorLogoPNG_1797605348517.png
-6712256349c4060008e9e0f0,Pluto TV Advent Calendar,https://images.pluto.tv/channels/6712256349c4060008e9e0f0/colorLogoPNG.png
 62fb6d4308f5ec0007453c09,Christmas 365,https://images.pluto.tv/channels/62fb6d4308f5ec0007453c09/colorLogoPNG.png
 6729d651c7626f0008b5dacf,Hearties Christmas 2026,https://images.pluto.tv/channels/6729d651c7626f0008b5dacf/colorLogoPNG_1793357896689.png
 67b4b8b47d8025b1610a0a57,The Martha Stewart Channel,https://images.pluto.tv/channels/67b4b8b47d8025b1610a0a57/colorLogoPNG.png
@@ -69,8 +63,11 @@
 62e91384210bec0007ba714c,The Dick Van Dyke Show,https://images.pluto.tv/channels/62e91384210bec0007ba714c/colorLogoPNG.png
 63a2f1dda0d69700078b7cba,I Love Lucy,https://images.pluto.tv/channels/63a2f1dda0d69700078b7cba/colorLogoPNG.png
 68d25c623175a2780d051d3a,Pluto TV Classic TV Variety,https://images.pluto.tv/channels/68d25c623175a2780d051d3a/colorLogoPNG_1758809678864.png
+6aeb2344525f7ccedc0594c5,Murder, She Wrote,https://images.pluto.tv/channels/6aeb2344525f7ccedc0594c5/colorLogoPNG_1793812469082.png
 63da365f60bc8f0008a50f44,Matlock,https://images.pluto.tv/channels/63da365f60bc8f0008a50f44/colorLogoPNG.png
 63e20bd160bc8f0008b4c949,Perry Mason,https://images.pluto.tv/channels/63e20bd160bc8f0008b4c949/colorLogoPNG.png
+6aeb235c505ec141429edae4,Universal Crime,https://images.pluto.tv/channels/6aeb235c505ec141429edae4/colorLogoPNG_1793812828594.png
+6aeb2361201a26e8b11dae9e,Universal Action,https://images.pluto.tv/channels/6aeb2361201a26e8b11dae9e/colorLogoPNG_1793903818129.png
 6ae9d26e426c6f08411649d3,The FBI,https://images.pluto.tv/channels/6ae9d26e426c6f08411649d3/colorLogoPNG_1793728905372.png
 696e61287d2afdec4ff2cb75,Pluto TV Classic TV Crime Drama,https://images.pluto.tv/channels/696e61287d2afdec4ff2cb75/colorLogoPNG_1768842232781.png
 630f1e6073bd1800082107f0,Pluto TV Retro Crime Drama,https://images.pluto.tv/channels/630f1e6073bd1800082107f0/colorLogoPNG.png
@@ -80,6 +77,7 @@
 62bdacc96a3751000811842d,Pluto TV Westerns,https://images.pluto.tv/channels/62bdacc96a3751000811842d/colorLogoPNG.png
 696e647b07ea70192d49f6a5,Bonanza,https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png
 65660223635c3c00086c2578,Rawhide,https://images.pluto.tv/channels/65660223635c3c00086c2578/colorLogoPNG.png
+6aeb236892aa8f3b1f1bfdd9,The Lone Ranger,https://images.pluto.tv/channels/6aeb236892aa8f3b1f1bfdd9/colorLogoPNG_1793814363960.png
 6a56add5f7dc4ada892d374b,The Wild Wild West,https://images.pluto.tv/channels/6a56add5f7dc4ada892d374b/colorLogoPNG_1784069781833.png
 62b97c5f0d8c8e0007cf48b9,Life &amp; Legend of Wyatt Earp,https://images.pluto.tv/channels/62b97c5f0d8c8e0007cf48b9/colorLogoPNG_1785353377746.png
 635659445b4c4700076d2ad1,Walker Texas Ranger,https://images.pluto.tv/channels/635659445b4c4700076d2ad1/colorLogoPNG.png
@@ -130,6 +128,7 @@
 6a56ae6e0cbe9fec861af567,Touched By An Angel,https://images.pluto.tv/channels/6a56ae6e0cbe9fec861af567/colorLogoPNG_1784070124490.png
 6a56ae45c868f8fd9818d59a,7th Heaven,https://images.pluto.tv/channels/6a56ae45c868f8fd9818d59a/colorLogoPNG_1784070025390.png
 62bdaf3470f09a000714a2f6,Degrassi,https://images.pluto.tv/channels/62bdaf3470f09a000714a2f6/colorLogoPNG_1796315747392.png
+6aeb23543c78e938a844472a,Little House on the Prairie,https://images.pluto.tv/channels/6aeb23543c78e938a844472a/colorLogoPNG_1793812534142.png
 62fb9ade112ca70007d8441d,Nonstop Drama,https://images.pluto.tv/channels/62fb9ade112ca70007d8441d/colorLogoPNG.png
 62e922f6675f71000736db3b,Doc Martin,https://images.pluto.tv/channels/62e922f6675f71000736db3b/colorLogoPNG.png
 6ad9030e9cc13e30e3011217,Deal Zone,https://images.pluto.tv/channels/6ad9030e9cc13e30e3011217/colorLogoPNG_1793196289560.png
